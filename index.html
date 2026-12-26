@@ -89,7 +89,7 @@ footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-bo
   <a class="btn rise" href="#about">About me</a>
 </section>
 <section id="about" style="--a:#2455ff88;--b:#ff8a2a55">
-  <img class="me rise" src="images/ajay.jpg" alt="P Venkata Siva Ajay">
+  <img class="me rise" src="ajay.jpg" alt="P Venkata Siva Ajay">
   <h2 class="rise">I learn by building</h2>
   <p class="rise">B.Tech EEE student at Godavari Institute of Engineering and Technology (GIET), Rajanagaram, graduating June 2027. I’m aiming for firmware work with STM32 and Embedded C, and I also work with ESP32, IoT and PCB design (NPTEL certified).</p>
   <p class="rise">Also built: a Tesla coil, gas detection, toll gate automation and ESP32 robots.</p>
@@ -121,9 +121,9 @@ wave('pwm',1280,d);
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.3});
 document.querySelectorAll('section').forEach(s=>io.observe(s));
 
-// Real photos: images/drone.jpg, helmet.jpg, lifi.jpg, ebike.jpg, ajay.jpg
+// Real photos: drone.jpg, helmet.jpg, lifi.jpg, ebike.jpg, ajay.jpg
 document.querySelectorAll('[data-photo]').forEach(s=>{
-  const src='images/'+s.dataset.photo+'.jpg',im=new Image();
+  const src=''+s.dataset.photo+'.jpg',im=new Image();
   im.onload=()=>s.style.setProperty('--photo','url("'+new URL(src,location.href)+'")');
   im.src=src;
 });
