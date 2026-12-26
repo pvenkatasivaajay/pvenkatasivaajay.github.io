@@ -44,6 +44,10 @@ p{max-width:34rem}
 footer{text-align:center;padding:6rem var(--pad) 4rem;background:linear-gradient(transparent,rgba(var(--veil),.95))}
 footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-bottom:3rem}
 .motto{font-size:clamp(2.2rem,6vw,6rem);line-height:1;font-weight:800}
+#drone::after{background:linear-gradient(0deg,rgba(var(--veil),.95),rgba(var(--veil),.55) 45%,rgba(var(--veil),.1))}
+#drone h2{font-size:clamp(3rem,7vw,7rem)}
+.me{width:min(100%,24rem);aspect-ratio:4/5;object-fit:cover;border:2px solid var(--sig);box-shadow:0 0 60px var(--a)}
+@media(min-width:900px){#about{justify-content:center;padding-right:40vw}.me{position:absolute;right:var(--pad);top:18vh;width:30vw}#about h2{font-size:6vw}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -84,7 +88,8 @@ footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-bo
   <h2 class="rise">E-bike</h2><p class="rise">A bicycle converted to electric drive.</p>
   <a class="btn rise" href="#about">About me</a>
 </section>
-<section id="about" data-photo="ajay" style="--a:#2455ff88;--b:#ff8a2a55">
+<section id="about" style="--a:#2455ff88;--b:#ff8a2a55">
+  <img class="me rise" src="images/ajay.jpg" alt="P Venkata Siva Ajay">
   <h2 class="rise">I learn by building</h2>
   <p class="rise">B.Tech EEE student at Godavari Institute of Engineering and Technology (GIET), Rajanagaram, graduating June 2027. I’m aiming for firmware work with STM32 and Embedded C, and I also work with ESP32, IoT and PCB design (NPTEL certified).</p>
   <p class="rise">Also built: a Tesla coil, gas detection, toll gate automation and ESP32 robots.</p>
